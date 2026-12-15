@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>BLOOM - Цветы с доставкой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="images/logo.svg" alt="BLOOM">
+        </div>
+        <div class="menu">
+            <a href="catalog.html">КАТАЛОГ</a>
+            <a href="delivery.html">ДОСТАВКА</a>
+            <a href="cart.html">КОРЗИНА</a>
+            <a href="delivery.html">КОНТАКТЫ</a>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="images/fon.png" alt="фон">
+        <h1>Цветы, которые говорят за вас!</h1>
+        <p>Свежие букеты с доставкой по городу</p>
+        <button><a href=catalog.html>Выбрать букет</a></button>
+    </div>
+
+    <h2>ПО ПОВОДУ</h2>
+    <div class="row">
+        <div class="povod">
+            <img src="images/svidanie.jpg" alt="Свидание">
+            <p>Свидание</p>
+        </div>
+        <div class="povod">
+            <img src="images/DR.jpg" alt="День рождения">
+            <p>День рождения</p>
+        </div>
+        <div class="povod">
+            <img src="images/svadba.jpg" alt="Свадьба">
+            <p>Свадьба</p>
+        </div>
+        <div class="povod">
+            <img src="images/prostotak.jpg" alt="Просто так">
+            <p>Просто так</p>
+        </div>
+    </div>
+
+    <h2>ПОПУЛЯРНЫЕ БУКЕТЫ</h2>
+    <div class="row">
+        <div class="buket">
+            <img src="images/rassvet.jpg" alt="Букет">
+            <p>Нежный рассвет</p>
+            <p>2 900₽</p>
+            <button onclick="addToCart('Нежный рассвет', 2900, 'images/rassvet.jpg')">В корзину</button>
+        </div>
+        <div class="buket">
+            <img src="images/miks.jpg" alt="Букет">
+            <p>Весенний микс</p>
+            <p>1 900₽</p>
+            <button onclick="addToCart('Весенний микс', 1900, 'images/miks.jpg')">В корзину</button>
+        </div>
+        <div class="buket">
+            <img src="images/klassika.jpg" alt="Букет">
+            <p>Классика</p>
+            <p>2500₽</p>
+            <button onclick="addToCart('Классика', 2500, 'images/klassika.jpg')">В корзину</button>
+        </div>
+        <div class="buket">
+            <img src="images/zaichik.jpg" alt="Букет">
+            <p>Зайчик</p>
+            <p>3 500₽</p>
+            <button onclick="addToCart('Зайчик', 3500, 'images/zaichik.jpg')">В корзину</button>
+        </div>
+    </div>
+
+    <h2>ПОЧЕМУ BLOOM</h2>
+    <div class="row">
+        <div class="why">
+            <p>Свежесть<br>Срезаем утром</p>
+        </div>
+        <div class="why">
+            <p>Доставка в<br>день заказа</p>
+        </div>
+        <div class="why">
+            <p>Ручная сборка<br>каждого букета</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-left">
+            <p>Цветы с доставкой по городу</p>
+            <img src="images/logo.svg" alt="BLOOM">
+        </div>
+        <div class="footer-right">
+            <p>Контакты:</p>
+            <p>+7 (927) 74-74-36</p>
+            <p>bloom_flower@gmail.com</p>
+            <p>Адрес:</p>
+            <p>г.Астрахань, ул. Куликова 42</p>
+        </div>
+    </div>
+
+    <p class="copyright">© 2026 BLOOM</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
